@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wifiattackdetect"
+version = "1.0.0"
+description = "A passive wireless IDS: watch the air (or a pcap) for the traces of Wi-Fi attack tools — deauthentication and disassociation floods, spoofed deauthentication on PMF-required networks, authentication floods, beacon floods, cloned BSSIDs, karma / MANA responders and channel-switch announcements. Transmits nothing."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "wifi", "wireless", "802.11", "wpa2", "wpa3", "monitor-mode", "pcap", "wids", "deauth", "intrusion-detection", "evil-twin", "blue-team"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/WiFiAttackDetect"
+Issues = "https://github.com/BegdeBekir/WiFiAttackDetect/issues"
+
+[project.scripts]
+wifiattackdetect = "wifiattackdetect.cli:main"
+
+[tool.setuptools]
+packages = ["wifiattackdetect"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
