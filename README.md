@@ -4,6 +4,10 @@
 
 **A passive wireless IDS: watch the air (or a pcap) for the traces of Wi-Fi attack tools — deauthentication and disassociation floods, spoofed deauthentication on PMF-required networks, authentication floods, beacon floods, cloned BSSIDs, karma / MANA responders and channel-switch announcements. Transmits nothing.**
 
+![WiFiAttackDetect — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 Most attacks on Wi-Fi are loud: to capture a handshake or push clients onto an evil twin, the attacker first
 disconnects them with forged deauthentication frames; to hide or confuse, beacon floods; to impersonate, a cloned
 access point. WiFiAttackDetect listens and recognises those patterns:
